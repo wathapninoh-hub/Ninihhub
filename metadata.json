@@ -1,0 +1,6 @@
+{
+  "name": "NINOH API AGENT",
+  "description": "Futuristic AI Chat & Coding Agent for Android supporting OpenRouter, Groq, Together AI, and custom OpenAI-compatible APIs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
